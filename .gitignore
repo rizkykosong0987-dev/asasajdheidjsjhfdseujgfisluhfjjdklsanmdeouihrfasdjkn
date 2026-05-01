@@ -1,0 +1,4 @@
+service-account.json
+*.db
+node_modules/
+.env
